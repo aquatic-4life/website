@@ -21,7 +21,7 @@ const featuredOffering = {
 
 const services = [
   { icon: Waves, title: "Mobile Private Swim Lessons", description: "Learn to swim with confidence! Personalized, seasonal mobile swim lessons for children and adults, tailored to individual skill levels and swimming goals.", features: ["All skill levels", "Personalized private instruction", "Returning Summer 2027"], link: "#swim", action: "Request a Quote" },
-  { icon: HeartPulse, title: "CPR / First Aid", description: "Hands-on training designed to help you build confidence and respond in an emergency.", features: ["Adult & Child CPR/AED", "First Aid training", "Certification options", "Non-certification options"], link: "#contact", action: "Inquire About Training" },
+  { icon: HeartPulse, title: "CPR / First Aid", description: "Hands-on training designed to help you build confidence and respond in an emergency.", features: ["Adult & Child CPR/AED", "First Aid training", "Certification options", "Non-certification options"], link: "#cpr", action: "Learn More" },
   { icon: BookOpen, title: "Coloring & Activity Books", description: "Swim-themed coloring pages and safety activities—perfect for lessons, camps, and rainy-day fun.", features: ["Water safety education", "Creative coloring activities", "Engaging learning experiences"], link: "#books", action: "Coming Soon" },
 ];
 const faqs = [
@@ -46,11 +46,11 @@ export default function AquaticTrainingSpaSite() {
             <a href="#about" className="hover:underline">Coach Tasha</a>
             <a href="#services" className="hover:underline">Services</a>
             <a href="#swim" className="hover:underline">Swim Lessons</a>
+            <a href="#cpr" className="hover:underline">CPR &amp; First Aid</a>
             <a href="#books" className="hover:underline">Books</a>
             <a href="#faq" className="hover:underline">FAQ</a>
-            <a href="#contact" className="hover:underline">Contact</a>
           </nav>
-          <Button asChild style={{ backgroundColor: ORANGE }} className="rounded-xl text-white"><a href="#featured">Featured Offering</a></Button>
+          <Button asChild style={{ backgroundColor: ORANGE }} className="rounded-xl text-white"><a href="#contact">Contact Us</a></Button>
         </div>
       </header>
 
@@ -108,6 +108,22 @@ export default function AquaticTrainingSpaSite() {
               <Button asChild className="mt-6 rounded-xl text-white" style={{ backgroundColor: ORANGE }}><a href={QUOTE}>Request a Quote <ArrowRight className="ml-2 h-4 w-4" /></a></Button>
             </div>
             <Card className="rounded-3xl"><CardHeader><CardTitle>No pool? No problem!</CardTitle></CardHeader><CardContent><p className="text-gray-700">Contact us to inquire about available pool options in your area.</p><Button asChild variant="outline" className="mt-5 rounded-xl"><a href="mailto:lparks@aquatic4life.com?subject=Swim%20Lesson%20Pool%20Options">Ask About Pool Options</a></Button></CardContent></Card>
+          </div>
+        </section>
+
+        <section id="cpr" className="scroll-mt-24 border-t bg-white py-16">
+          <div className="container mx-auto grid items-center gap-8 px-4 md:grid-cols-2">
+            <div>
+              <p className="text-sm font-semibold uppercase tracking-wide" style={{ color: BLUE }}>Life-Saving Skills</p>
+              <h2 className="mt-3 text-3xl font-bold md:text-4xl">CPR &amp; First Aid Training</h2>
+              <h3 className="mt-4 text-xl font-semibold" style={{ color: ORANGE }}>Be prepared when it matters most.</h3>
+              <p className="mt-4 text-gray-700">Build confidence and learn essential life-saving skills through hands-on training with Coach Tasha.</p>
+              <ul className="mt-5 space-y-3 text-gray-700">
+                {["Adult & Child CPR/AED", "First Aid training", "Certification options", "Non-certification training options"].map(item => <li key={item} className="flex items-center gap-2"><CheckCircle2 className="h-5 w-5 shrink-0" style={{ color: BLUE }} />{item}</li>)}
+              </ul>
+              <Button asChild className="mt-6 rounded-xl text-white" style={{ backgroundColor: ORANGE }}><a href="#contact">Inquire About Training <ArrowRight className="ml-2 h-4 w-4" /></a></Button>
+            </div>
+            <div className="flex justify-center"><img src="/coach-tashee-cpr.png" alt="Coach Tasha with a CPR training manikin" className="max-h-80 w-full max-w-sm object-contain" /></div>
           </div>
         </section>
 
